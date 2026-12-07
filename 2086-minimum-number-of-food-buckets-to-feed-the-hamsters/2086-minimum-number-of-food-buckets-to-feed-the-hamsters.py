@@ -14,7 +14,7 @@ class Solution:
 
                 elif i - 1 >= 0 and hamsters[i - 1] == '.':
                     buckets += 1
-                # Trapped on both sides
+                
                 else:
                     return -1
             i += 1
