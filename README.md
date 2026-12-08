@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1019-next-greater-node-in-linked-list](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1882-process-tasks-using-servers](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [2256-minimum-average-difference](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/2256-minimum-average-difference/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [2256-minimum-average-difference](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
