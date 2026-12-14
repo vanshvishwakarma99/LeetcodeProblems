@@ -1,5 +1,10 @@
-class Solution:
-    def shiftingLetters(self, s: str, shifts: List[int]) -> str:
+class Solution(object):
+    def shiftingLetters(self, s, shifts):
+        """
+        :type s: str
+        :type shifts: List[int]
+        :rtype: str
+        """
         chars = list(s)
         total_shifts = 0
         
@@ -9,3 +14,4 @@ class Solution:
             chars[i] = chr(shifted_pos + ord('a'))
             
         return "".join(chars)
+        
