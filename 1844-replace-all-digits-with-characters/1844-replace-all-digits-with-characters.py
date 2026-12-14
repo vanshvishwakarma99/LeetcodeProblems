@@ -1,5 +1,9 @@
-class Solution:
-    def replaceDigits(self, s: str) -> str:
+class Solution(object):
+    def replaceDigits(self, s):
+        """
+        :type s: str
+        :rtype: str
+        """
         chars = list(s)
         
         for i in range(1, len(chars), 2):
@@ -8,3 +12,4 @@ class Solution:
             chars[i] = chr(ord(prev_char) + shift_val)
             
         return "".join(chars)
+        
