@@ -1,5 +1,9 @@
-class Solution:
-    def climbStairs(self, n: int) -> int:
+class Solution(object):
+    def climbStairs(self, n):
+        """
+        :type n: int
+        :rtype: int
+        """
         if n <= 2:
             return n
         
@@ -12,3 +16,4 @@ class Solution:
             one_step_back = current
             
         return one_step_back
+        
