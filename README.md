@@ -380,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0262-trips-and-users](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/0262-trips-and-users/) | Hard |
 | [0577-employee-bonus](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/0577-employee-bonus/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/1068-product-sales-analysis-i/) | Easy |
+| [1193-monthly-transactions-i](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/1193-monthly-transactions-i/) | Medium |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
 | [1667-fix-names-in-a-table](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/1667-fix-names-in-a-table/) | Easy |
