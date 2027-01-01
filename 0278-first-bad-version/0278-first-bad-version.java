@@ -14,7 +14,6 @@ public class Solution extends VersionControl {
                 left = mid + 1;   // First bad version is strictly to the right
             }
         }
-
         return left;
     }
 }
