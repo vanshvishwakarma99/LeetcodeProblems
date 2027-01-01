@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0278-first-bad-version](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/0278-first-bad-version/) | Easy |
 | [1201-ugly-number-iii](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/1201-ugly-number-iii/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -447,4 +448,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/vanshvishwakarma99/LeetcodeProblems/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
